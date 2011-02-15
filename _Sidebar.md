@@ -1,18 +1,20 @@
+* [[Setting Up]]
+* [[Configuration]]
+* [[Writing Madcow Tests]]
+* [[Running Madcow Tests]]
+* [[Madcow Operations]]
+* [[Madcow Operations - Table Functions]]
+* [[Madcow Operations - XPath Extras]]
+* [[Data Parameters]]
+* [[Templates]]
+* [[Spreadsheet Scenario Testing]]
 
-[[Setting Up]]
-[[Configuration]]
-[[Writing Madcow Tests]]
-[[Running Madcow Tests]]
-[[Madcow Operations]]
-[[Madcow Operations - Table Functions]]
-[[Madcow Operations - XPath Extras]]
-[[Data Parameters]]
-[[Templates]]
-[[Spreadsheet Scenario Testing]]
+Extending and Customising Madcow
 
-## Extending and Customising Madcow
-[[Page Transformers]]
-[[Creating XPath Extensions]]
+* [[Page Transformers]]
+* [[Creating XPath Extensions]]
 
-[[FAQ]]
-[[Glossary]]
+Reference
+
+* [[FAQ]]
+* [[Glossary]]
