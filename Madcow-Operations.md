@@ -22,7 +22,7 @@
 
 <table>
 <tr><th>Operation</th><th align="left">checkValueNotEmpty</th></tr>
-<tr><td>Description</td><td>Checks a given HTML element contains a non empty text value between its opening and closing tags. \\
+<tr><td>Description</td><td>Checks a given HTML element contains a non empty text value between its opening and closing tags. <br/>
 null, "" and " " are all considered empty text values.</td></tr>
 <tr><td>Usage</td><td>[MADCOW:htmlElementReference].checkValueNotEmpty</td></tr>
 <tr><td>Examples</td><td>searchResultsField.checkValueNotEmpty</td></tr>
@@ -35,24 +35,26 @@ null, "" and " " are all considered empty text values.</td></tr>
 <tr><td>Description</td><td>Executes a given event on a given HTML element.</td></tr>
 <tr><td>Usage</td><td>[MADCOW:htmlElementReference].executeEvent = eventType</td></tr>
 <tr><td>Notes</td><td>The "eventType" must be one of the following.<br/>
-* submit
-* change
-* load
-* unload
-* focus
-* focusin
-* focusout
-* blur
-* keydown
-* keypress
-* input
-* keyup
-* reset
-* beforeunload
-* DOMContentLoaded
-* propertychange
-* readystatechange
-* error</td></tr>
+<ul>
+<li>submit</li>
+<li>change</li>
+<li>load</li>
+<li>unload</li>
+<li>focus</li>
+<li>focusin</li>
+<li>focusout</li>
+<li>blur</li>
+<li>keydown</li>
+<li>keypress</li>
+<li>input</li>
+<li>keyup</li>
+<li>reset</li>
+<li>beforeunload</li>
+<li>DOMContentLoaded</li>
+<li>propertychange</li>
+<li>readystatechange</li>
+<li>error</li>
+</ul></td></tr>
 <tr><td>Examples</td><td>ajaxDataEntryField.executeEvent = keyup</td></tr>
 </table>
 
@@ -60,8 +62,7 @@ null, "" and " " are all considered empty text values.</td></tr>
 
 <table>
 <tr><th>Operation</th><th align="left">executeSql</th></tr>
-<tr><td>Description</td><td>Executes some arbitrary SQL. \\
-Uses the database defined within the madcow.database.properties file.</td></tr>
+<tr><td>Description</td><td>Executes some arbitrary SQL.<br/>Uses the database defined within the madcow.database.properties file.</td></tr>
 <tr><td>Usage</td><td>executeSql = [MADCOW:some SQL]</td></tr>
 <tr><td>Examples</td><td>executeSql = "update user set enabled = false where username = 'testUser'"</td></tr>
 </table>
@@ -137,17 +138,14 @@ Uses the database defined within the madcow.database.properties file.</td></tr>
 <tr><td>Description</td><td>Shows the specified element text on the overview report.</td></tr>
 <tr><td>Usage</td><td>[MADCOW:htmlElement].showOnReport = [MADCOW:name of reported]</td></tr>
 <tr><td>Examples</td><td>country.showOnReport = "SelectedCountry"</td></tr>
-</table>
+<tr><td>Advanced></td><td>Show on Report also supports a format string to use when displaying the value on the report.<br/>
+When displayed, it will replace all occurances of the 'value' name with the text from the element on the page.<br/>
 
-Show on Report also supports a format string to use when displaying the value on the report.
-When displayed, it will replace all occurances of the 'value' name with the text from the element on the page.
-
-```
 showOnReport = [xpath: "//*[@id='addressId']",
                 value: 'CreatedAddressNumber',
-                valueFormatString: '<a href="http://test-site/address/show/CreatedAddressNumber">View CreatedAddressNumber</a>']
-```
-
+                valueFormatString: '&lt;a href="http://test-site/address/show/CreatedAddressNumber"&gt;View CreatedAddressNumber</a>']
+</td></tr>
+</table>
 
 ## Submit Form
 
@@ -288,7 +286,7 @@ showOnReport = [xpath: "//*[@id='addressId']",
 
 <table>
 <tr><th>Operation</th><th align="left">previousResponse</th></tr>
-<tr><td>Description</td><td>This operation provides the ability to revert to the previously loaded response for further testing of the previous page if testing of the current response is complete.</td></tr>
+<tr><td>Description</td><td>This operation provides the ability to revert to the previously loaded response <br/>for further testing of the previous page if testing of the current response is complete.</td></tr>
 <tr><td>Usage</td><td>previousResponse</td></tr>
 <tr><td>Examples</td><td>previousResponse</td></tr>
 </table>
