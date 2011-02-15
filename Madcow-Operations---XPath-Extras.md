@@ -1,4 +1,4 @@
-# Madcow Operations - XPath Extensions
+# Madcow Operations - XPath Extras
 
 ## Ends With
 
