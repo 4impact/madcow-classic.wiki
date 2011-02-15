@@ -1,4 +1,3 @@
-
 # Writing Madcow Tests
 
 ## Your first test
@@ -94,13 +93,9 @@ fourimpactLink.clickLink
 To write tests in groovy simple create your own package structure under the `test/groovy` directory and create a Groovy Class that extends MadcowTestCase.  You can create tests by creating methods that start with "test" and have the `void` return type.  Everything else is the same.
 
 ```
-package au.com.google
+public class GoogleTest extends au.com.ts4impact.Madcow.engine.MadcowTestCase {
 
-import au.com.ts4impact.Madcow.engine.MadcowTestCase
-
-public class GoogleTest extends MadcowTestCase {
-
-  void testSearchForAptive() {
+  void testSearchPage() {
     invokeUrl = "http://google.com.au"
     searchBox.value = "4impact"
     searchButton.clickButton
