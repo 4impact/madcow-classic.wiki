@@ -12,6 +12,8 @@ Spreadsheets
 
 
 ## Spreadsheet Example
+[[images/madcow-spreadsheet-example1.jpg]]
 
 ## Example using Data Parameters and Templates
+[[images/madcow-spreadsheet-example2.jpg]]
 
