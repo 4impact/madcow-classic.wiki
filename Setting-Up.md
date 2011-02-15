@@ -1,8 +1,10 @@
-# Requirements
+# Setting Up
+
+## Requirements
 
 * Java v1.5+ - [[http://java.com]]
 
-# Installation
+## Installation
 
 * unzip the madcow-x-install.zip (where x is the version of Madcow you are installing) into your new madcow project directory
 
@@ -12,10 +14,10 @@ cd new-madcow-test-project
 unzip madcow-x-install.zip
 ```
 
-# Running Madcow
+## Running Madcow
 Run the either the `runMadcow.sh` or `runMadcow.bat` scripts from the command line in the root directory of this project directory structure
 
-## Running Linux and Mac OSX Script
+### Running Linux and Mac OSX Script
 ```
 user@host:~/new-madcow-test-project$ ls -a
 .  ..  .madcow  build  conf  lib  runMadcow.sh  runMadcow.bat  test
@@ -23,12 +25,12 @@ user@host:~/new-madcow-test-project$ chmod u+x runMadcow.sh
 user@host:~/new-madcow-test-project$ ./runMadcow.sh
 ```
 
-## Running Windows Script
+### Running Windows Script
 ```
 C:\new-madcow-test-project> runMadcow.bat
 ```
 
-# Madcow Upgrades
+## Madcow Upgrades
 
 1. Remove the Madcow directory (_.madcow_) from within your Madcow test project
 ```
