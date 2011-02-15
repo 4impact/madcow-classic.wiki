@@ -1,3 +1,6 @@
+# Home
+
+## What is Madcow?
 Madcow is a test automation tool, which allows:
 
 * running of a single test and test suites
@@ -8,3 +11,6 @@ Madcow is a test automation tool, which allows:
 * develop tests as groovy classes, property files, csv or spreadsheets
 * allow complex element names to be mapped to simple names to ease development
 * parallel execution of tests
+
+## Where to now?
+[[Setting Up]]
