@@ -78,7 +78,6 @@ The "eventType" must be one of the following.
 * propertychange
 * readystatechange
 * error
-```
 
 ### Examples
 ```
