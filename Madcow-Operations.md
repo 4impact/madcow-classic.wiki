@@ -54,6 +54,7 @@ Executes a given event on a given HTML element.
 ### Usage
 ```
 [MADCOW:htmlElementReference].executeEvent = eventType
+```
 
 ### Notes
 
