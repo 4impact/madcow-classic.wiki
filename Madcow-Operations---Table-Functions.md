@@ -14,7 +14,7 @@ to be handled by a custom Madcow Operation plugin.
             <td></td>
         </tr>
     </tbody>
-</table>
+
 ```
 
 ## Before Using an Operation - Select a Row
@@ -24,55 +24,96 @@ command to select the row, this then enables performing table commands on the se
 
 ## Table Count Rows
 
-<table>
-<tr><th>Operation</th><th align="left">table.countRows.</th></tr>
-<tr><td>Description</td><td>Operation to count the rows for the HTML table, this allows subsequent verification commands test against the number of rows. <br/>
+Operation to count the rows for the HTML table, this allows subsequent verification commands test against the number of rows.
+
 <ul>
 <li>equals</li>
 <li>greatherThan</li>
 <li>greaterThanOrEquals</li>
 <li>lessThan</li>
 <li>lessThanOrEquals</li>
-</ul></td></tr>
-<tr><td>Usage</td><td>[MADCOW:htmlElementReference].table.countRows.[verification command] = [number to verify]</td></tr>
-<tr><td>Examples</td><td>searchResultsTable.table.countRows.equals = 1<br/>  searchResultsTable.table.countRows.greaterThan = 1 <br/><br/>  searchResultsTable.table.countRows.lessThanOrEquals = 2</td></tr>
-</table>
+</ul>
+
+
+### Usage
+```
+[MADCOW:htmlElementReference].table.countRows.[verification command] = [number to verify]
+```
+
+### Examples
+```
+searchResultsTable.table.countRows.equals = 1
+searchResultsTable.table.countRows.greaterThan = 1 
+searchResultsTable.table.countRows.lessThanOrEquals = 2
+```
+
+***
 
 ## Table Select Row
 
-<table>
-<tr><th>Operation</th><th align="left">table.selectRow</th></tr>
-<tr><td>Description</td><td>Operation to select a row for the HTML table, this allows subsequent table commands to reference this row using the currentRow syntax.</td></tr>
-<tr><td>Usage</td><td>[MADCOW:htmlElementReference].table.selectRow = [columnName1 : 'columnValue1', columnName2 : 'columnValue2']</td></tr>
-<tr><td>Examples</td><td>searchResultsTable.table.selectRow = [country : 'New Zealand']</td></tr>
-</table>
+Operation to select a row for the HTML table, this allows subsequent table commands to reference this row using the currentRow syntax.
+
+### Usage
+```
+[MADCOW:htmlElementReference].table.selectRow = [columnName1 : 'columnValue1', columnName2 : 'columnValue2']
+```
+
+### Examples
+```
+searchResultsTable.table.selectRow = [country : 'New Zealand']
+```
+
+***
 
 ## Table Click Link
 
-<table>
-<tr><th>Operation</th><th align="left">table.currentRow.clickLink</th></tr>
-<tr><td>Description</td><td>Clicks a link within a specific column on the current selected row in an HTML table.</td></tr>
-<tr><td>Usage</td><td>[MADCOW:htmlTableReference].table.currentRow.clickLink = [columnName]</td></tr>
-<tr><td>Examples</td><td>searchResultsTable.table.currentRow.clickLink = 'Id'</td></tr>
-</table>
+Clicks a link within a specific column on the current selected row in an HTML table.
+
+### Usage
+```
+[MADCOW:htmlTableReference].table.currentRow.clickLink = [columnName]
+```
+
+### Examples
+```
+searchResultsTable.table.currentRow.clickLink = 'Id'
+```
+
+***
 
 ## Table Check Value
 
-<table>
-<tr><th>Operation</th><th align="left">table.currentRow.checkValue</th></tr>
-<tr><td>Description</td><td>Checks a table cell contains a given text value for the specified column on the current selected row in an HTML table.</td></tr>
-<tr><td>Usage</td><td>[MADCOW:htmlTableReference].table.currentRow.checkValue = [columnName : columnValue, columnName2 : columnValue2]</td></tr>
-<tr><td>Examples</td><td>searchResultsTable.table.currentRow.checkValue = [country : 'New Zealand'] <br/>  searchResultsTable.table.currentRow.checkValue = [country : 'New Zealand', province : 'Otago']</td></tr>
-</table>
+Checks a table cell contains a given text value for the specified column on the current selected row in an HTML table.
+
+### Usage
+```
+[MADCOW:htmlTableReference].table.currentRow.checkValue = [columnName : columnValue, columnName2 : columnValue2]
+```
+
+### Examples
+```
+searchResultsTable.table.currentRow.checkValue = [country : 'New Zealand'] 
+  searchResultsTable.table.currentRow.checkValue = [country : 'New Zealand', province : 'Otago']
+```
+
+***
 
 ## Table Value
 
-<table>
-<tr><th>Operation</th><th align="left">table.currentRow.value</th></tr>
-<tr><td>Description</td><td>Sets a table cell text value with a given text value for the specified column on the current selected row in an HTML table.</td></tr>
-<tr><td>Usage</td><td>[MADCOW:htmlTableReference].table.currentRow.value = [columnName : columnValue, columnName2 : columnValue2]</td></tr>
-<tr><td>Examples</td><td>searchResultsTable.table.currentRow.value = [country : 'New Zealand'] <br/>  searchResultsTable.table.currentRow.value = [country : 'New Zealand', province : 'Otago']</td></tr>
-</table>
+Sets a table cell text value with a given text value for the specified column on the current selected row in an HTML table.
+
+### Usage
+```
+[MADCOW:htmlTableReference].table.currentRow.value = [columnName : columnValue, columnName2 : columnValue2]
+```
+
+### Examples
+```
+searchResultsTable.table.currentRow.value = [country : 'New Zealand'] 
+searchResultsTable.table.currentRow.value = [country : 'New Zealand', province : 'Otago']
+```
+
+***
 
 ## Special Row Selection Syntax
 
