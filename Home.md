@@ -1,6 +1,6 @@
 # Home
 
-[[images/madcow.medium.jpg]]
+[[images/madcow.medium.jpg|float|align=right]]
 
 Madcow is a test automation tool, which allows:
 
