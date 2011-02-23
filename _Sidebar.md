@@ -1,3 +1,4 @@
+* [[Home]]
 * [[Setting Up]]
 * [[Configuration]]
 * [[Writing Madcow Tests]]
