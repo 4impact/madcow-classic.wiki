@@ -1,8 +1,7 @@
 # Home
 
-![Madcow](images/madcow.medium.jpg)
+[[images/madcow.medium.jpg]]
 
-## What is Madcow?
 Madcow is a test automation tool, which allows:
 
 * running of a single test and test suites
