@@ -22,6 +22,7 @@ to be handled by a custom Madcow Operation plugin.
 Before performing any `*.table.currentRow.*` operation on a table you must first use the `*.table.selectRow` 
 command to select the row, this then enables performing table commands on the selected row using the `*.table.currentRow.*` syntax.
 
+<a name="selectRow"/>
 ## Table Select Row
 
 Operation to select a row for the HTML table, this allows subsequent table commands to reference this row using the currentRow syntax.
