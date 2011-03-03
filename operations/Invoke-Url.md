@@ -5,10 +5,10 @@ Executes a request to a given URL.
 ## Usage
 ```
 invokeUrl = [URL_REFERENCE]
-
-See the URL [[Configuration]] Section for more details on configuring the URL Reference.
-
 ```
+
+See the URL [Configuration](Configuration#urlConfiguration) Section for more details on configuring the URL Reference.
+
 
 ## Examples
 ```
