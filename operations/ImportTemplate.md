@@ -5,7 +5,7 @@ Imports a template properties file in place at the point of the import operation
 
 ## Usage
 ```
-import = "[MADCOW:The name of the template file]"
+importTemplate = "[MADCOW:The name of the template file]"
 ```
 
 ## Examples
