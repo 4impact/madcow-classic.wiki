@@ -22,33 +22,6 @@ to be handled by a custom Madcow Operation plugin.
 Before performing any `*.table.currentRow.*` operation on a table you must first use the `*.table.selectRow` 
 command to select the row, this then enables performing table commands on the selected row using the `*.table.currentRow.*` syntax.
 
-## Table Count Rows
-
-Operation to count the rows for the HTML table, this allows subsequent verification commands test against the number of rows.
-
-<ul>
-<li>equals</li>
-<li>greatherThan</li>
-<li>greaterThanOrEquals</li>
-<li>lessThan</li>
-<li>lessThanOrEquals</li>
-</ul>
-
-
-### Usage
-```
-[MADCOW:htmlElementReference].table.countRows.[verification command] = [number to verify]
-```
-
-### Examples
-```
-searchResultsTable.table.countRows.equals = 1
-searchResultsTable.table.countRows.greaterThan = 1 
-searchResultsTable.table.countRows.lessThanOrEquals = 2
-```
-
-***
-
 ## Table Select Row
 
 Operation to select a row for the HTML table, this allows subsequent table commands to reference this row using the currentRow syntax.
@@ -62,58 +35,6 @@ Operation to select a row for the HTML table, this allows subsequent table comma
 ```
 searchResultsTable.table.selectRow = [country : 'New Zealand']
 ```
-
-***
-
-## Table Click Link
-
-Clicks a link within a specific column on the current selected row in an HTML table.
-
-### Usage
-```
-[MADCOW:htmlTableReference].table.currentRow.clickLink = [columnName]
-```
-
-### Examples
-```
-searchResultsTable.table.currentRow.clickLink = 'Id'
-```
-
-***
-
-## Table Check Value
-
-Checks a table cell contains a given text value for the specified column on the current selected row in an HTML table.
-
-### Usage
-```
-[MADCOW:htmlTableReference].table.currentRow.checkValue = [columnName : columnValue, columnName2 : columnValue2]
-```
-
-### Examples
-```
-searchResultsTable.table.currentRow.checkValue = [country : 'New Zealand'] 
-  searchResultsTable.table.currentRow.checkValue = [country : 'New Zealand', province : 'Otago']
-```
-
-***
-
-## Table Value
-
-Sets a table cell text value with a given text value for the specified column on the current selected row in an HTML table.
-
-### Usage
-```
-[MADCOW:htmlTableReference].table.currentRow.value = [columnName : columnValue, columnName2 : columnValue2]
-```
-
-### Examples
-```
-searchResultsTable.table.currentRow.value = [country : 'New Zealand'] 
-searchResultsTable.table.currentRow.value = [country : 'New Zealand', province : 'Otago']
-```
-
-***
 
 ## Special Row Selection Syntax
 
