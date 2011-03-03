@@ -3,7 +3,7 @@
 * [[Configuration]]
 * [[Writing Madcow Tests]]
 * [[Running Madcow Tests]]
-* [[Madcow Operations]]
+* [[operations/Madcow Operations]]
 * [[Madcow Operations - Table Functions]]
 * [[Madcow Operations - XPath Extras]]
 * [[Data Parameters]]
