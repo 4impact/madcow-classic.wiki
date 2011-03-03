@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Madcow Operations]]
+* [[Madcow Operations - Table]]
 
 Operations
 
