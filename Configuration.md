@@ -7,9 +7,18 @@ To assist in managing multiple target environments, Madcow supports single or mu
 
 ### Single URL Property File
 
-For instance, having a hard-coded URL for a Create Address page, `invokeUrl = http://test-site/address/create`
-can be expressed as `invokeUrl = TEST_SITE/address/create` where the _TEST_SITE_ key is defined in the URL mappings file
-`TEST_SITE=http://test-site`
+For instance, having a hard-coded URL for a Create Address page, 
+```
+invokeUrl = http://test-site/address/create
+```
+can be expressed as 
+```
+invokeUrl = TEST_SITE/address/create
+``` 
+where the _TEST_SITE_ key is defined in the URL mappings file
+```
+TEST_SITE=http://test-site
+```
 
 For this example, when Madcow is executing the `invokeUrl` command, it will substitute _TEST_SITE_ with `http://test-site`
 
