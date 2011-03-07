@@ -17,5 +17,6 @@ Extending and Customising Madcow
 
 Reference
 
+* [[Madcow Best Practices]]
 * [[FAQ]]
 * [[Glossary]]
