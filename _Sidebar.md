@@ -12,6 +12,7 @@
 
 Extending and Customising Madcow
 
+* [[Madcow Plugins]]
 * [[Page Transformers]]
 * [[Creating XPath Extensions]]
 
