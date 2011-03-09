@@ -24,6 +24,7 @@ Operations
 * [[Select Form]]
 * [[Set Radio Button]]
 * [[Show on Report]]
+* [[Store]]
 * [[Store Cookie]]
 * [[Store Header]]
 * [[Store Property]]
