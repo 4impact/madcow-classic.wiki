@@ -30,7 +30,7 @@ For a single URL property file, it must be named `madcow.url.properties`.
 There is no restriction on the number of key/value pairs in the property file.
 
 ### Multiple URL Property Files
-As Madcow supports multiple URL properties files, you can therefor have a collection of url files, each with a unique URL, using the same identification key to allow quick switching between target environments, without any need to change individual `invokeUrl` commands.
+As Madcow supports multiple URL properties files, you can therefore have a collection of url files, each with a unique URL, using the same identification key to allow quick switching between target environments, without any need to change individual `invokeUrl` commands.
 
 Each URL property file must be suffixed with `.madcow.url.properties`, however, when specifying which to use, it is only the name in front of the `.madcow.url.properties` postfix that is used.
 
