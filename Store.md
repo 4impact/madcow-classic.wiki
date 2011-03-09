@@ -16,7 +16,7 @@ Use the stored parameter:
 searchField.value = @MyReferenceNumber
 ```
 
-For more details see [Data Parameters]
+For more details see [[Data Parameters]]
 
 ## Examples
 ```
