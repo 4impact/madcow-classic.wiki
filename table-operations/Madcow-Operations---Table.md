@@ -53,7 +53,7 @@ myTable.table.selectRow = last
 ```
 
 ### Row(number)
-Select a row by its row number - 'row{n}' - where {n} is the number of the row (1 being the first row from the top, 2 being the next, etc).
+Select a row by its row number - `row{n}` - where {n} is the number of the row (1 being the first row from the top, 2 being the next, etc).
 ```
 myTable.table.selectRow = row3
 ```
