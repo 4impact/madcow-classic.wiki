@@ -11,4 +11,7 @@ Sets a table cell text value with a given text value for the specified column on
 ```
 searchResultsTable.table.currentRow.value = [country : 'New Zealand'] 
 searchResultsTable.table.currentRow.value = [country : 'New Zealand', province : 'Otago']
+searchResultsTable.table.currentRow.value = ['firstColumn' : 'UnitA']
+searchResultsTable.table.currentRow.value = ['lastColumn' : 'Earth']
+searchResultsTable.table.currentRow.value = ['column3' : 'Australia']
 ```
