@@ -60,7 +60,7 @@ myTable.table.selectRow = row3
 
 ## Special Column Selection Syntax
 
-There are two special values that simplify selecting the first or last column in a table.
+When operating on a column within a given table row, there are some special keywords that Madcow will recognise and process differently.
 
 ### First Column
 Select the first column for the current row in a table - `firstColumn`
@@ -76,4 +76,12 @@ Selects the last column for the current row in a table - `lastColumn`
 myTable.table.currentRow.clickLink = 'lastColumn'
 myTable.table.currentRow.checkValue = ['lastColumn' : 'some value']
 myTable.table.currentRow.value = ['lastColumn' : 'some value']
+```
+
+### Column(number)
+Selects a given column by its column number - `column{n}` where {n} is the number of the column (1 being the first column from the left, 2 being the next, etc).
+```
+myTable.table.currentRow.clickLink = 'column1'
+myTable.table.currentRow.checkValue = ['column3' : 'some value']
+myTable.table.currentRow.value = ['column5' : 'some value']
 ```
