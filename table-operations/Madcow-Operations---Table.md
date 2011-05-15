@@ -38,7 +38,7 @@ searchResultsTable.table.selectRow = [country : 'New Zealand']
 ```
 
 ## Special Row Selection Syntax
-When selecting a row, there a some of special keywords that Madcow will recognise, and process differently. These can be used to select a particular row without having to know (or care about) the title.
+When selecting a row, there a some of special keywords that Madcow will recognise, and process differently. These can be used to select a particular row without having to know (or care about) the contents of any given cell.
 
 ### First
 Select the first row in a table - `first`
@@ -60,7 +60,7 @@ myTable.table.selectRow = row3
 
 ## Special Column Selection Syntax
 
-When operating on a column within a given table row, there are some special keywords that Madcow will recognise and process differently.
+When operating on a column within a given table row, there are some special keywords that Madcow will recognise and process differently. These can be used to operate on a column without having to know (or care) about the title.
 
 ### First Column
 Select the first column for the current row in a table - `firstColumn`
