@@ -38,8 +38,7 @@ searchResultsTable.table.selectRow = [country : 'New Zealand']
 ```
 
 ## Special Row Selection Syntax
-
-There are two special values that simplify selecting the first or last row in a table.
+When selecting a row, there a some of special keywords that Madcow will recognise, and process differently. These can be used to select a particular row without having to know (or care about) the title.
 
 ### First
 Select the first row in a table - `first`
@@ -50,8 +49,13 @@ myTable.table.selectRow = first
 ### Last
 Select the last row in a table - `last`
 ```
-myTable.table.selectRow = 'last'
+myTable.table.selectRow = last
 ```
+
+### Row(number)
+Select a row by its row number - 'row{n}' - where {n} is the number of the row (1 being the first row from the top, 2 being the next, etc).
+'''
+myTable.table.selectRow = row3
 
 ## Special Column Selection Syntax
 
