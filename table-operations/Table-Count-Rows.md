@@ -32,9 +32,9 @@ The ``countRows`` operation also optionally allows the user to specify some sele
 #Make sure there are no rows where suburb = 'west end'
 searchResultsTable.table.countRows['Suburb' : 'West End'].equals = 0
 
-#Make sure that 10 rows have the value 'Brisbane' in their fourth column
+#Make sure that 10 rows where the fourth column = 'Brisbane'
 searchResultsTable.table.countRows['column4' : 'BRISBANE'].equals = 10
 
-#Check that there are more than 9 rows where state = 'Queensland' and the last column contains '4000'
+#Check that there are more than 9 rows where state = 'Queensland' and the last column = '4000'
 searchResultsTable.table.countRows['State' : 'Queensland', 'lastColumn' : '4000'].greaterThan = 9
 ```
