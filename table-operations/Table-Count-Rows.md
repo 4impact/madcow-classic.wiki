@@ -20,7 +20,7 @@ searchResultsTable.table.countRows.greaterThan = 1
 searchResultsTable.table.countRows.lessThanOrEquals = 2
 ```
 # Table Count Rows with selection criteria
-The ``countRows`` operation also optionally allows the user to specify some selection criteria, so that only rows where a certain value is true will be counted.
+The ``countRows`` operation also optionally allows the user to specify some selection criteria, so that rows will only be counted if they have a given value in a given column.
 
 ## Usage
 ```
