@@ -5,7 +5,7 @@
 Table Commands expect a standard HTML table structure. A table with a different structure will need 
 to be handled by a custom Madcow Operation plugin.
 ```
-<table>
+<table> 
     <thead>
         <th></th>
     </thead>
