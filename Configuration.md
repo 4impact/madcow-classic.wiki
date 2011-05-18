@@ -54,10 +54,39 @@ ant run-all-tests -Dmadcow.url.properties.file="integrated"
 For multiple URL property files, each must be suffixed with `.madcow.url.properties`.
 There is no restriction on the number of key/value pairs in the property file.
 
+
 ## Database Configuration
-The Madcow [Execute SQL] step allows the user execute a given SQL script into a database under test. In order to support this process, Madcow will attempt to find a database properties file containing the database connection details
+The Madcow [Execute SQL] step allows the user execute a given SQL script into a database under test. In order to facilitate this process, Madcow will attempt to find a database properties file containing the database connection details. Madcow supports having either a single or multiple database property files.
 
 ###A single database properties file###
-By default, Madcow will attempt to load database properties from a file called `madcow.database.properties`. The user is able to override 
+By default, Madcow will attempt to load database properties from a file called `madcow.database.properties`. If only one environment is going to be tested against, then add the database properties to this file in the _conf_ directory.
 
 ###Multiple database properties files
+If Madcow will be run against multiple environments, it's advisable to keep a separate database properties file for each environment.
+
+Each database property file must be suffixed with `.madcow.database.properties`, and only the part of the filename in front of `.madcow.database.properties` needs to be supplied when specifying which properties file to use.
+
+So, if we had two database property files, one named `development.madcow.database.properties` and the other `integrated.madcow.database.properties`, they are referred to by `development` and `integrated` respectively.
+
+In order to specify which database properties file to use, the filename needs to be specified when running Madcow.
+
+Using the shell script:
+```
+./runMadcow.sh -d development
+./runMadcow.sh -d integrated
+```
+
+Or as an ant property:
+```
+ant run-all-tests -Dmadcow.database.properties.file="development"
+ant run-all-tests -Dmadcow.database.properties.file="integrated"
+```
+
+###Required configurables###
+The following example file shows all of the properties that need to be set in order to have Madcow utilise database connectivity.
+{code title="Example madcow.database.properties"}
+jdbc.className=com.mysql.jdbc.Driver
+jdbc.url=jdbc:mysql://localhost:3306/madcowdatabase
+jdbc.user=madcowuser
+jdbc.password=madcowpassword
+{code}
