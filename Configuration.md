@@ -84,9 +84,9 @@ ant run-all-tests -Dmadcow.database.properties.file="integrated"
 
 ###Required configurables###
 The following example file shows all of the properties that need to be set in order to have Madcow utilise database connectivity.
-{code title="Example madcow.database.properties"}
+```
 jdbc.className=com.mysql.jdbc.Driver
 jdbc.url=jdbc:mysql://localhost:3306/madcowdatabase
 jdbc.user=madcowuser
 jdbc.password=madcowpassword
-{code}
+```
