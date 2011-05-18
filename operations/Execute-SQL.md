@@ -1,6 +1,6 @@
 # Execute SQL
 
-Executes some arbitrary SQL. Uses the database defined within the madcow.database.properties file.
+Executes some arbitrary SQL. Please note that a database configuration needs to be defined within the `madcow.database.properties` file.
 
 ## Usage
 ```
