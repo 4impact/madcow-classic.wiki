@@ -55,4 +55,9 @@ For multiple URL property files, each must be suffixed with `.madcow.url.propert
 There is no restriction on the number of key/value pairs in the property file.
 
 ## Database Configuration
-TODO - `madcow.database.properties`
+The Madcow [Execute SQL] step allows the user execute a given SQL script into a database under test. In order to support this process, Madcow will attempt to find a database properties file containing the database connection details
+
+###A single database properties file###
+By default, Madcow will attempt to load database properties from a file called `madcow.database.properties`. The user is able to override 
+
+###Multiple database properties files
