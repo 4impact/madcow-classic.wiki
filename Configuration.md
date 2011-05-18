@@ -4,7 +4,7 @@ Once Madcow is setup and running correctly, the configuration files within the _
 
 <a name="urlConfiguration"/>
 ## URL Configuration
-To assist in managing multiple target environments, Madcow supports single or multiple URL property files. These property files are used to substitute the URL being invoked by the `invokeUrl` command.
+To assist in managing multiple target environments, Madcow supports single or multiple URL property files. These property files are used to substitute the URL being invoked by the [[Invoke Url]] command.
 
 ### Single URL Property File
 
