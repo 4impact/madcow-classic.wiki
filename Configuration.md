@@ -56,7 +56,7 @@ There is no restriction on the number of key/value pairs in the property file.
 
 
 ## Database Configuration
-The Madcow [Execute SQL] step allows the user execute a given SQL script into a database under test. In order to facilitate this process, Madcow will attempt to find a database properties file containing the database connection details. Madcow supports having either a single or multiple database property files.
+The Madcow [[Execute SQL]] step allows the user execute a given SQL script into a database under test. In order to facilitate this process, Madcow will attempt to find a database properties file containing the database connection details. Madcow supports having either a single or multiple database property files.
 
 ###A single database properties file###
 By default, Madcow will attempt to load database properties from a file called `madcow.database.properties`. If only one environment is going to be tested against, then add the database properties to this file in the _conf_ directory.
