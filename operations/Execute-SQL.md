@@ -4,7 +4,7 @@ Executes some arbitrary SQL. Uses the database defined within the madcow.databas
 
 ## Usage
 ```
-executeSql = [MADCOW:some SQL]
+executeSql = [some SQL]
 ```
 
 ## Examples
