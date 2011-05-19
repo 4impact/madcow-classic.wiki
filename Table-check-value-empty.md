@@ -1,4 +1,4 @@
-# Table Check Value
+# Table Check Value Empty
 
 Checks that a given cell is empty on the currently selected table row.
 
