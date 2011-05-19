@@ -85,3 +85,12 @@ myTable.table.currentRow.clickLink = 'column1'
 myTable.table.currentRow.checkValue = ['column3' : 'some value']
 myTable.table.currentRow.value = ['column5' : 'some value']
 ```
+
+# More Information
+Click one of the following links for more information about a given Madcow table operation!
+
+* [[Table Check Value]]
+* [[Table Click Link]]
+* [[Table Count Rows]]
+* [[Table Select Field]]
+* [[Table Value]]
