@@ -25,8 +25,9 @@ verifyText = [regex : "/^([a-z0-9_\.-]+)@([\da-z\.-]+)\.([a-z\.]{2,6})$/", descr
 #More Information
 Click one of the following to get more detailed information about a given Madcow operation!
 
-* [[Check Value Not Empty]]
 * [[Check Value]]
+* [[Check Value Empty]]
+* [[Check Value Not Empty]]
 * [[Click Button]]
 * [[Click Link]]
 * [[Execute Event]]
