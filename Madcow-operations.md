@@ -22,7 +22,7 @@ or
 verifyText = [regex : "/^([a-z0-9_\.-]+)@([\da-z\.-]+)\.([a-z\.]{2,6})$/", description : "checking for the emails"]
 ```
 
-##More Information
+#More Information
 Click one of the following to get more detailed information about a given Madcow operation!
 
 * [[Check Value Not Empty]]
