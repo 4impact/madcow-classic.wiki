@@ -90,6 +90,7 @@ myTable.table.currentRow.value = ['column5' : 'some value']
 Click one of the following links for more information about a given Madcow table operation!
 
 * [[Table Check Value]]
+* [[Table Check Value Empty]]
 * [[Table Click Link]]
 * [[Table Count Rows]]
 * [[Table Select Field]]
