@@ -8,6 +8,7 @@
 * [[Madcow Operations - XPath Extras]]
 * [[Data Parameters]]
 * [[Templates]]
+* [[Macros]]
 * [[Spreadsheet Scenario Testing]]
 
 Extending and Customising Madcow
