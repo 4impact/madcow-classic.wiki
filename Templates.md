@@ -78,3 +78,7 @@ searchResults.table.currentRow.checkValue = ['Country' : 'New Zealand', 'lastCol
 searchResults.table.selectRow = ['Country' : 'United States of America']
 searchResults.table.currentRow.checkValue = ['Country' : 'United States of America', 'lastColumn' : 'USD']
 ```
+
+## Default Values for Parameters in Templates
+
+In order to maxamise the flexibility of templates, you can define a default value for any of the parameters used in the template. You can define a default value for a parmeter like so `\{parameterName\}.default=\{parameterValue\}`. The following example illustrates how.
