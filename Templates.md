@@ -81,21 +81,40 @@ searchResults.table.currentRow.checkValue = ['Country' : 'United States of Ameri
 
 ## Default Values for Parameters in Templates
 
-In order to maxamise the flexibility of templates, you can define a default value for any of the parameters used in the template. You can define a default value for a parmeter like so `{parameterName}.default={parameterValue}`. The following example illustrates how.
+In order to maxamise the flexibility of templates, we can define a default value for any of the parameters used in the template. This allows us to only override the parameters that we want to change.
 
-### Country Template with Defaults
+You can define a default value for a parmeter like so: `{parameterName}.default={parameterValue}`. The following example illustrates in more detail.
+
+### SearchAddressTemplate
 ```
-@selectedCountry.default=Australia
-@selectedCountryCurrency.default=AUD
+@addressLine.default = 55 Shemp Street
+@postCode.default = 4000
+@state.default = Queensland
 
-searchResults.table.selectRow = ['Country' : @selectedCountry]
-searchResults.table.currentRow.checkValue = ['Country' : '@selectedCountry', 'lastColumn' : '@selectedCountryCurrency']
+addressLineField.value = @addressLine
+postCodeField.value = @postCode
+stateField.selectField = @state
+
+searchButton.clickButton
 ```
 
-### CountryTest with Defaults
+### SearchTest
 ```
-testInfo = Test various countries
+testInfo = Search for an address
 
-# Uses default values - Australia, and AUD
-import = CountryTemplate
+@addressLine = 124 Queen Street
+import = SearchAddressTemplate
+```
+
+### Expanded version of SearchTest
+```
+testInfo = Search for an address
+
+
+addressLineField.value = 124 Queen Street
+postCodeField.value = 4000
+stateField.selectField = Queensland
+
+searchButton.clickButton
+
 ```
