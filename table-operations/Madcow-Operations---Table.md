@@ -94,4 +94,5 @@ Click one of the following links for more information about a given Madcow table
 * [[Table Click Link]]
 * [[Table Count Rows]]
 * [[Table Select Field]]
+* [[Table Set Radio Button]]
 * [[Table Value]]

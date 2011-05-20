@@ -9,4 +9,5 @@ Madcow Table Operations
 * [[Table Click Link]]
 * [[Table Count Rows]]
 * [[Table Select Field]]
+* [[Table Set Radio Button]]
 * [[Table Value]]
