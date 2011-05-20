@@ -11,5 +11,5 @@ Macros give us the power to evaluate some groovy code, and have the result used 
 accidentpage_accidentTime.setValue = madcow.eval({ new Date().format("H:m:ss") })
 
 #Read the contents of the description file and input it into the description field
-accidentpage_accidentDescription.setValue = madcow.eval({ new File('/tmp/awesomeFile.txt').getText() })
+accidentpage_accidentDescription.setValue = madcow.eval({ new File('/tmp/descriptionFile.txt').getText() })
 ```
