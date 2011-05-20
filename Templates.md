@@ -81,4 +81,21 @@ searchResults.table.currentRow.checkValue = ['Country' : 'United States of Ameri
 
 ## Default Values for Parameters in Templates
 
-In order to maxamise the flexibility of templates, you can define a default value for any of the parameters used in the template. You can define a default value for a parmeter like so `\{parameterName\}.default=\{parameterValue\}`. The following example illustrates how.
+In order to maxamise the flexibility of templates, you can define a default value for any of the parameters used in the template. You can define a default value for a parmeter like so `{parameterName}.default={parameterValue}`. The following example illustrates how.
+
+### Country Template with Defaults
+```
+@selectedCountry.default=Australia
+@selectedCountryCurrency.default=AUD
+
+searchResults.table.selectRow = ['Country' : @selectedCountry]
+searchResults.table.currentRow.checkValue = ['Country' : '@selectedCountry', 'lastColumn' : '@selectedCountryCurrency']
+```
+
+### CountryTest with Defaults
+```
+testInfo = Test various countries
+
+# Uses default values - Australia, and AUD
+import = CountryTemplate
+```
