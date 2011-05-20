@@ -35,6 +35,7 @@ searchResults.table.currentRow.checkValue = ['Country' : 'New Zealand', 'lastCol
 
 > When importing a template, exclude the _.properties_ file extension!
 
+
 ## Data Parameters and Templates
 
 As templates support all Madcow operations, they support the use of [[Data Parameters]].
@@ -78,6 +79,7 @@ searchResults.table.currentRow.checkValue = ['Country' : 'New Zealand', 'lastCol
 searchResults.table.selectRow = ['Country' : 'United States of America']
 searchResults.table.currentRow.checkValue = ['Country' : 'United States of America', 'lastColumn' : 'USD']
 ```
+
 
 ## Default Values for Parameters in Templates
 
