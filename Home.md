@@ -2,13 +2,20 @@
 
 [[images/madcow.medium.jpg|float|align=right]]
 
-Madcow is a test automation tool, which:
+Madcow is a web application test automation tool optimised for:
 
-* allows running of a single test and test suites
-* has a simple extension architecture allowing addition of new steps
-* supports integration into continuous build
-* is simple to integrate into your existing project
-* is simple to integrate into your favourite IDE
-* allows users to develop tests as groovy classes, property files, csv or spreadsheets
-* allows complex element names to be mapped to simple names to ease development
-* can execute tests in parallel
+* data-rich, enterprise web applications
+* system and acceptance testing
+* system testers - coding ability not required
+
+Features:
+
+* simple procedural testing language
+* run a single test or test suite
+* simple extension architecture for addition of new steps
+* support integration into continuous build
+* simple to integrate into your existing project
+* simple to integrate into your favourite IDE
+* test specification in groovy language, property file, csv or spreadsheet
+* map complex web page element names to simple names to ease development
+* execute tests in parallel
