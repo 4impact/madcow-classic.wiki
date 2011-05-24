@@ -20,3 +20,8 @@ Version Control Systems (VCS) like Subversion (SVN) or Git are useful additions 
 
 Subversion is probably to simplest open-source VCS to learn. For more information see http://subversion.apache.org/
 
+## Spreadsheet versus Properties tests
+
+Spreadsheet tests are useful when you want to create multiple test scenarios with the only difference being the data used in each scenario. They are also useful if you wish to test certain algorithms or calculations being performed by the system under test as these can be modeled in the spreadsheet test.
+
+Properties tests are more flexible than spreadsheet tests and should be used for most of the functional testing. As the test scenarios become more complex the use of data parameters and templates allows re-use of the test scripts as discussed above. 
