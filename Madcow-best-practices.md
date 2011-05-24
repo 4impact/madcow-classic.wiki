@@ -14,16 +14,9 @@ importTemplate  = Login
 ....
 ```
 
-instead of 
-```
-@username.default = Fred
-@password.default = Flintstone
+## Use a version control system to store tests
 
-invokeUrl = TEST_SITE
+Version Control Systems (VCS) like Subversion (SVN) or Git are useful additions to your test development. VCSs give you the ability to retrieve old versions of your tests, share tests with other testers, tag revisions of tests and, branch and merge tests.
 
-usernameField.value = @username
-passwordField.value = @password
+Subversion is probably to simplest open-source VCS to learn. For more information see http://subversion.apache.org/
 
-submitButton.click
-...
-```
