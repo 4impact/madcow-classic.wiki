@@ -34,7 +34,10 @@ Operation to select a row for the HTML table, this allows subsequent table comma
 
 ### Examples
 ```
+#Select the row where the 'country' column equals 'New Zealand'
 searchResultsTable.table.selectRow = [country : 'New Zealand']
+
+#Select the row where 'country' equals 'Australia' and 'state' equals 'Queensland'
 searchResultsTable.table.selectRow = [country : 'Australia', state : 'Queensland']
 ```
 
