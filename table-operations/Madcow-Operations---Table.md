@@ -35,6 +35,7 @@ Operation to select a row for the HTML table, this allows subsequent table comma
 ### Examples
 ```
 searchResultsTable.table.selectRow = [country : 'New Zealand']
+searchResultsTable.table.selectRow = [country : 'Australia', state : 'Queensland']
 ```
 
 ## Special Row Selection Syntax
