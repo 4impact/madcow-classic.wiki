@@ -14,3 +14,10 @@ Mac OSX:
 sudo keytool -importcert -alias website -keystore `/usr/libexec/java_home`/lib/security/cacerts -file website.cert
 ```
 > The default keychain password is 'changeit'
+
+## Adding comments to your tests
+To add single line comment to a test simply prepend a \# to the front of the line.
+
+```
+# this is a useful test
+```
