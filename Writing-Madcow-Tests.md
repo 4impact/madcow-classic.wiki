@@ -135,3 +135,10 @@ The most powerful way of writing tests in Madcow is in a CSV file or spreadsheet
 ## Using Data Binding Parameters
 
 Madcow allows the use of data parameters, to specify reusable pieces of test data throughout a test. This allows a test to be _data driven_ rather than being bound to a specific set of data throughout the test. The data parameters are used through the _@_ notation. See [[Data Parameters]] for more information.
+
+## Adding comments to your tests
+To add single line comment to a test simply prepend a \# to the front of the line.
+
+```
+# this is a useful test
+```
