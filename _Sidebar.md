@@ -3,8 +3,8 @@
 * [[Configuration]]
 * [[Writing Madcow Tests]]
 * [[Running Madcow Tests]]
-h2. [[Madcow Operations]]
 
+### [[Madcow Operations]]
 * [[Check Value]]
 * [[Check Value Empty]]
 * [[Check Value Not Empty]]
