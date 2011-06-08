@@ -10,4 +10,4 @@ Madcow Table Operations
 * [[Table Count Rows]]
 * [[Table Select Field]]
 * [[Table Set Radio Button]]
-* [[Table Value|Table Value]]
+* [[Table Value]]
