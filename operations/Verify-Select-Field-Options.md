@@ -1,6 +1,6 @@
 # Verify Select Field Options
 
-Verify the select field contains the given options.
+Verify the select field contains all of the given options, and no others.
 
 ## Usage
 ```
