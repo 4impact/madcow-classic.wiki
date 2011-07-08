@@ -65,6 +65,7 @@ Click one of the following to get more detailed information about a given Madcow
 * [[Verify Not Exists]]
 * [[Verify Property]]
 * [[Verify Select Field Options]]
+* [[Verify Select Field Contains]]
 * [[Verify Text Area]]
 * [[Verify Text Is Not]]
 * [[Verify Text]]
