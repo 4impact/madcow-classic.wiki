@@ -102,20 +102,22 @@ Specifies the internet browser that Madcow will emulate by default. This option 
 * InternetExplorer7
 * Firefox3
 * Firefox2
-eg.
+
+For example:
+
 ```madcow.browser = Firefox3```
 
 ### madcow.threads
-Specifies the maximum number of concurrent threads of execution that Madcow will use to execute tests (when running more than one). More threads will increase the load on both the system under test, and the system running Madcow.
-eg.
+Specifies the maximum number of concurrent threads of execution that Madcow will use to execute tests (when running more than one). More threads will increase the load on both the system under test, and the system running Madcow. For example:
+
 ```madcow.threads = 10```
 
 ###madcow.default.url
-This configurable specifies the url configuration file that Madcow will use by default. If this configurable isn't set, madcow will use the url configuration in conf/madcow.url.properties by default. This configurable can be overridden when running Madcow by using the -u switch, followed by the prefix for the url configration file of choice (eg. -u DEV will use conf/DEV.madcow.url.properties)
-eg.
+This configurable specifies the url configuration file that Madcow will use by default. If this configurable isn't set, madcow will use the url configuration in conf/madcow.url.properties by default. This configurable can be overridden when running Madcow by using the -u switch, followed by the prefix for the url configration file of choice (eg. -u DEV will use conf/DEV.madcow.url.properties). For example:
+
 ```madcow.default.url = DEV```
 
 ###madcow.default.database
-This configurable specifies the database configuration file that Madcow will use by default. If this configurable isn't set, madcow will use the database configuration in conf/madcow.database.properties by default. This configurable can be overridden when running madcow by using the -d switch, followed by the prefix for the database configuration file of choice (eg -d DEV will use conf/DEV.madcow.database.properties)
-eg.
+This configurable specifies the database configuration file that Madcow will use by default. If this configurable isn't set, madcow will use the database configuration in conf/madcow.database.properties by default. This configurable can be overridden when running madcow by using the -d switch, followed by the prefix for the database configuration file of choice (eg -d DEV will use conf/DEV.madcow.database.properties). For example:
+
 ```madcow.default.database = localDB```
