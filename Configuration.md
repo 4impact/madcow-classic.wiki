@@ -97,6 +97,7 @@ Once you factor in all of the possibilities for running Madcow from the command-
 ##Valid Configurables for *madcow.config.properties*
 ### madcow.browser
 Specifies the internet browser that Madcow will emulate by default. This option can be overridden when running madcow, by using the -b switch followed by the browser of choice. The following are valid values for this configurable:
+
 * InternetExplorer6
 * InternetExplorer7
 * Firefox3
