@@ -95,7 +95,26 @@ jdbc.password=madcowpassword
 Once you factor in all of the possibilities for running Madcow from the command-line, it can get to be a fairly long piece of typing. In order to facilitate running Madcow with predictable values, Madcow can optionally read default values for certain configurables from ``conf/madcow.config.properties``. Any value specified in ``conf/madcow.config.properties`` can still be overridden with the command-line arguments specified on this page, and in [[Running Madcow Tests]].
 
 ##Valid Configurables for *madcow.config.properties*
-###vdfbfd
-###ksdfjsdf
-###sdfkjsdfkj
+### madcow.browser
+Specifies the internet browser that Madcow will emulate by default. This option can be overridden when running madcow, by using the -b switch followed by the browser of choice. The following are valid values for this configurable:
+* InternetExplorer6
+* InternetExplorer7
+* Firefox3
+* Firefox2
+eg.
+```madcow.browser = Firefox3```
 
+### madcow.threads
+Specifies the maximum number of concurrent threads of execution that Madcow will use to execute tests (when running more than one). More threads will increase the load on both the system under test, and the system running Madcow.
+eg.
+```madcow.threads = 10```
+
+###madcow.default.url
+This configurable specifies the url configuration file that Madcow will use by default. If this configurable isn't set, madcow will use the url configuration in conf/madcow.url.properties by default. This configurable can be overridden when running Madcow by using the -u switch, followed by the prefix for the url configration file of choice (eg. -u DEV will use conf/DEV.madcow.url.properties)
+eg.
+```madcow.default.url = DEV```
+
+###madcow.default.database
+This configurable specifies the database configuration file that Madcow will use by default. If this configurable isn't set, madcow will use the database configuration in conf/madcow.database.properties by default. This configurable can be overridden when running madcow by using the -d switch, followed by the prefix for the database configuration file of choice (eg -d DEV will use conf/DEV.madcow.database.properties)
+eg.
+```madcow.default.database = localDB```
