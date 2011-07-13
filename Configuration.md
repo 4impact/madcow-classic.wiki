@@ -91,4 +91,11 @@ jdbc.user=madcowuser
 jdbc.password=madcowpassword
 ```
 
-# ``madcow.config.properties`` - setting defaults for Madcow
+# Setting defaults for Madcow
+Once you factor in all of the possibilities for running Madcow from the command-line, it can get to be a fairly long piece of typing. In order to facilitate running Madcow with predictable values, Madcow can optionally read default values for certain configurables from ``conf/madcow.config.properties``. Any value specified in ``conf/madcow.config.properties`` can still be overridden with the command-line arguments specified on this page, and in [[Running Madcow Tests]].
+
+##Valid Configurables for *madcow.config.properties*
+###vdfbfd
+###ksdfjsdf
+###sdfkjsdfkj
+
