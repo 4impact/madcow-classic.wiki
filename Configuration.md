@@ -90,3 +90,5 @@ jdbc.url=jdbc:mysql://localhost:3306/madcowdatabase
 jdbc.user=madcowuser
 jdbc.password=madcowpassword
 ```
+
+# ``madcow.config.properties`` - setting defaults for Madcow
