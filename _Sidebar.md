@@ -9,6 +9,7 @@
 * [[Data Parameters]]
 * [[Templates]]
 * [[Macros]]
+* [[Disabling A Test]]
 * [[Spreadsheet Scenario Testing]]
 
 Extending and Customising Madcow
