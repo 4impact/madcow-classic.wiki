@@ -1,16 +1,5 @@
 # List of Madcow Operations
 
-## Table Operations
-
-* [[Table Check Value]]
-* [[Table Check Value Contains]]
-* [[Table Check Value Empty]]
-* [[Table Click Link]]
-* [[Table Count Rows]]
-* [[Table Select Field]]
-* [[Table Set Radio Button]]
-* [[Table Value]]
-
 ## Operations
 
 * [[Check Value]]
@@ -66,3 +55,14 @@
 * [[Wait For Text]]
 * [[Wait Seconds]]
 * [[Wait Until Exists]]
+
+## Table Operations
+
+* [[Table Check Value]]
+* [[Table Check Value Contains]]
+* [[Table Check Value Empty]]
+* [[Table Click Link]]
+* [[Table Count Rows]]
+* [[Table Select Field]]
+* [[Table Set Radio Button]]
+* [[Table Value]]
