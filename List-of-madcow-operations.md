@@ -1,6 +1,7 @@
-h1. List of Madcow Operations
+# List of Madcow Operations
 
-h4. Table Operations
+## Table Operations
+
 * [[Table Check Value]]
 * [[Table Check Value Contains]]
 * [[Table Check Value Empty]]
@@ -10,7 +11,7 @@ h4. Table Operations
 * [[Table Set Radio Button]]
 * [[Table Value]]
 
-h4. Operations
+## Operations
 
 * [[Check Value]]
 * [[Check Value Contains]]
