@@ -3,16 +3,18 @@
 * [[Configuration]]
 * [[Writing Madcow Tests]]
 * [[Running Madcow Tests]]
-* [[Madcow Operations]]
-* [[List of Madcow Operations]]
-* [[Madcow Operations - Table]]
-* [[List of Madcow Table Operations]]
-* [[Madcow Operations - XPath Extras]]
 * [[Data Parameters]]
 * [[Templates]]
 * [[Macros]]
 * [[Disabling A Test]]
 * [[Spreadsheet Scenario Testing]]
+
+Madcow Operations
+
+* [[Madcow Operations]]
+* [[Madcow Operations - Table]]
+* [[Madcow Operations - XPath Extras]]
+* [[List of Madcow Operations]]
 
 Extending and Customising Madcow
 
