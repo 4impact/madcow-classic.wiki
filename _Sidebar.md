@@ -9,7 +9,7 @@
 * [[Disabling A Test]]
 * [[Spreadsheet Scenario Testing]]
 
-Madcow Operations
+*Madcow Operations*
 
 * [[Madcow Operations]]
 * [[Madcow Operations - Table]]
