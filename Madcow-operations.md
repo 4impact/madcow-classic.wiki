@@ -1,4 +1,7 @@
 # Madcow Operations
+Operations are what a user must specify in order to make Madcow interact with the site under test. A testcase is essentially made up of a sequential list of operations (with a scattering of comments and other things). 
+
+For detailed information about each operation available in Madcow, please see the [[List of Madcow Operations]].
 
 ## Standard Operation Sytax
 
@@ -21,60 +24,3 @@ or
 ```
 verifyText = [regex : "/^([a-z0-9_\.-]+)@([\da-z\.-]+)\.([a-z\.]{2,6})$/", description : "checking for the emails"]
 ```
-
-#More Information
-Click one of the following to get more detailed information about a given Madcow operation!
-
-* [[Check Value]]
-* [[Check Value Contains]]
-* [[Check Value Empty]]
-* [[Check Value Not Empty]]
-* [[Click Button]]
-* [[Click Link]]
-* [[Execute Event]]
-* [[Execute Javascript]]
-* [[Execute SQL]]
-* [[Follow Frame]]
-* [[Import Template]]
-* [[Import Test]]
-* [[Invoke Url]]
-* [[Is Radio Button Selected]]
-* [[Is Radio Button Unselected]]
-* [[Madcow Skip]]
-* [[Previous Response]]
-* [[Select Checkbox]]
-* [[Select Field]]
-* [[Select Form]]
-* [[Set Radio Button]]
-* [[Show on Report]]
-* [[Store]]
-* [[Store Cookie]]
-* [[Store Header]]
-* [[Store Property]]
-* [[Store RegEx]]
-* [[Store XPath]]
-* [[Submit Form]]
-* [[Test Info]]
-* [[Unselect Checkbox]]
-* [[Value]]
-* [[Verify Checkbox]]
-* [[Verify Cookie]]
-* [[Verify Element]]
-* [[Verify Exists]]
-* [[Verify Input Field]]
-* [[Verify Links]]
-* [[Verify Not Exists]]
-* [[Verify Property]]
-* [[Verify Select Field Options]]
-* [[Verify Select Field Contains]]
-* [[Verify Text Area]]
-* [[Verify Text Is Not]]
-* [[Verify Text]]
-* [[Verify Title]]
-* [[Verify XPath]]
-* [[Wait For Element]]
-* [[Wait For Radio Button Not Selected]]
-* [[Wait For Radio Button Selected]]
-* [[Wait For Text]]
-* [[Wait Seconds]]
-* [[Wait Until Exists]]
