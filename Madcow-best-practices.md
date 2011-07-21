@@ -18,7 +18,7 @@ importTemplate  = Login
 
 In order to maximise the flexibility of templates, we usually use data parameters to specify the values for each operation used in the template. In order to prevent having to specify values for parameters that we don't care about, it's advisable to set default values for all parameters used in a given template. That way if a value hasn't been specified for the data parameter, the template will still function correctly. 
 
-The following example demonstrates setting default values for a template that will select a drivers name. If the calling test doesn't specify a value for ''@firstname'' or ''@lastname'', then the driver name will be set to ''Joe Schmoe''
+The following example demonstrates setting default values for a template that will select a drivers name. If the calling test doesn't specify a value for ``@firstname`` or ``@lastname``, then the driver name will be set to ``Joe Schmoe``.
 
 ```
 #-----------------------------#
