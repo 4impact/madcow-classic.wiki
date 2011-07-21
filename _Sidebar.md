@@ -9,21 +9,21 @@
 * [[Disabling A Test]]
 * [[Spreadsheet Scenario Testing]]
 
-**Madcow Operations**
+Madcow Operations
 
 * [[Madcow Operations]]
 * [[Madcow Operations - Table]]
 * [[Madcow Operations - XPath Extras]]
-* [[List of Madcow Operations]]
 
-**Extending and Customising Madcow**
+Extending and Customising Madcow
 
 * [[Madcow Plugins]]
 * [[Page Transformers]]
 * [[Creating XPath Extensions]]
 
-**Reference**
+Reference
 
 * [[Madcow Best Practices]]
 * [[FAQ]]
 * [[Glossary]]
+* [[List of Madcow Operations]]
