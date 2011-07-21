@@ -1,7 +1,5 @@
 # List of Madcow Operations
 
-## Operations
-
 * [[Check Value]]
 * [[Check Value Contains]]
 * [[Check Value Empty]]
@@ -31,6 +29,14 @@
 * [[Store RegEx]]
 * [[Store XPath]]
 * [[Submit Form]]
+* [[Table Check Value]]
+* [[Table Check Value Contains]]
+* [[Table Check Value Empty]]
+* [[Table Click Link]]
+* [[Table Count Rows]]
+* [[Table Select Field]]
+* [[Table Set Radio Button]]
+* [[Table Value]]
 * [[Test Info]]
 * [[Unselect Checkbox]]
 * [[Value]]
@@ -55,14 +61,3 @@
 * [[Wait For Text]]
 * [[Wait Seconds]]
 * [[Wait Until Exists]]
-
-## Table Operations
-
-* [[Table Check Value]]
-* [[Table Check Value Contains]]
-* [[Table Check Value Empty]]
-* [[Table Click Link]]
-* [[Table Count Rows]]
-* [[Table Select Field]]
-* [[Table Set Radio Button]]
-* [[Table Value]]
