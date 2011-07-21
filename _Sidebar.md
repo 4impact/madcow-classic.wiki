@@ -4,8 +4,9 @@
 * [[Writing Madcow Tests]]
 * [[Running Madcow Tests]]
 * [[Madcow Operations]]
-** asdasda
+* [[List of Madcow Operations]]
 * [[Madcow Operations - Table]]
+* [[List of Madcow Table Operations]]
 * [[Madcow Operations - XPath Extras]]
 * [[Data Parameters]]
 * [[Templates]]
