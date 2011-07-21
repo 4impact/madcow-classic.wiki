@@ -1,6 +1,6 @@
 # Table Check Value Contains
 
-Checks a table cell contains a given text value for the specified column on the current selected row in an HTML table. This operation differs from [Table Check Value] in that it doesn't have to match the entire value, just a portion of it.
+Checks a table cell contains a given text value for the specified column on the current selected row in an HTML table. This operation differs from [[Table Check Value]] in that it doesn't have to match the entire value, just a portion of it.
 
 ## Usage
 ```
