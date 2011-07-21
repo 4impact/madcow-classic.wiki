@@ -1,6 +1,8 @@
 * [[Home]]
 * [[Madcow Operations]]
+** [[List of Madcow Operations]]
 * [[Madcow Operations - Table]]
+** [[List of Madcow Table Operations]]
 
 Madcow Table Operations
 
