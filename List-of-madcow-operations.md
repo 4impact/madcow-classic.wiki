@@ -1,5 +1,6 @@
 # List of Madcow Operations
 
+* [[Check Attribute]]
 * [[Check Value]]
 * [[Check Value Contains]]
 * [[Check Value Empty]]
