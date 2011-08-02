@@ -9,5 +9,5 @@ Allows the user to check the options available in a select field for a given tab
 
 ## Examples
 ```
-searchResultsTable.table.currentRow.verifySelectFieldOptions = [country : 'New Zealand','Australia','Singapore','Indonesia'] 
+searchResultsTable.table.currentRow.verifySelectFieldOptions = [country : ['New Zealand','Australia','Singapore','Indonesia'] ] 
 ```
