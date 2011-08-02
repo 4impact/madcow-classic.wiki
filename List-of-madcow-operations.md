@@ -38,6 +38,8 @@
 * [[Table Select Field]]
 * [[Table Set Radio Button]]
 * [[Table Value]]
+* [[Table Verify Select Field Options]]
+* [[Table Verify Select Field Contains]]
 * [[Test Info]]
 * [[Unselect Checkbox]]
 * [[Value]]
