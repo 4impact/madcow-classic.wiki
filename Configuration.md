@@ -121,3 +121,23 @@ This configurable specifies the url configuration file that Madcow will use by d
 This configurable specifies the database configuration file that Madcow will use by default. If this configurable isn't set, madcow will use the database configuration in conf/madcow.database.properties by default. This configurable can be overridden when running madcow by using the -d switch, followed by the prefix for the database configuration file of choice (eg -d DEV will use conf/DEV.madcow.database.properties). For example:
 
 ```madcow.default.database = localDB```
+
+### madcow.proxy.url
+This configurable tells Madcow to use the specified http proxy when attempting to access the site under test.
+
+```madcow.proxy.url = localhost```
+
+### madcow.proxy.port
+This configurable tells Madcow to use the specified port when attempting to use an http proxy to access the system under test. If this value is not set, then Madcow will attempt to use port 80. Please note - this configurable _must_ be used in conjunction with **madcow.proxy.url**.
+
+```madcow.proxy.port = 80```
+
+### madcow.proxy.user
+This configurable tells Madcow to attempt to authenticate with the specified username when using an http proxy to access the system under test. Please note - this configurable _must_ be used in conjunction with **madcow.proxy.url**.
+
+```madcow.proxy.user = joeschmoe```
+
+### madcow.proxy.password
+This configurable tells Madcow to attempt to authenticate with the specified password when using an http proxy to access the system under test. Please note - this configurable _must_ be used in conjunction with **madcow.proxy.url**.
+
+```madcow.proxy.password = awesomeJoe66```
