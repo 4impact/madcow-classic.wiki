@@ -3,10 +3,10 @@
 Operation to count the rows for the HTML table, this allows subsequent verification commands test against the number of rows.
 
 * equals
-* greatherThan
+* greaterThan
 * greaterThanOrEquals
 * lessThan
-* lessThanOrEquals]
+* lessThanOrEquals
 
 ## Usage
 ```
