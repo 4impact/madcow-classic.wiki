@@ -97,6 +97,7 @@ Click one of the following links for more information about a given Madcow table
 * [[Table Check Value Contains]]
 * [[Table Check Value Empty]]
 * [[Table Click Link]]
+* [[Table Click Row]]
 * [[Table Count Rows]]
 * [[Table Select Field]]
 * [[Table Set Radio Button]]
