@@ -99,7 +99,7 @@ Click one of the following links for more information about a given Madcow table
 * [[Table Click Link]]
 * [[Table Click Row]]
 * [[Table Count Rows]]
-* [[Table Count Columns]]
+* [[Table Count Header Columns]]
 * [[Table Select Field]]
 * [[Table Set Radio Button]]
 * [[Table Value]]
