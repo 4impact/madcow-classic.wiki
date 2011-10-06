@@ -36,6 +36,7 @@
 * [[Table Click Link]]
 * [[Table Click Row]]
 * [[Table Count Rows]]
+* [[Table Count Header Columns]] 
 * [[Table Select Field]]
 * [[Table Set Radio Button]]
 * [[Table Value]]
