@@ -21,8 +21,6 @@ This section contains some awesome tips for getting started on developing the Ma
 
 * add/change code as usual. Do commits. Check the build locally.
 
-* pushing it up to GitHub will automagically instigate a Bamboo build -- its just _soooo_ sweet\!
-
 --
 ## Getting started on the Madcow Test Site
 
