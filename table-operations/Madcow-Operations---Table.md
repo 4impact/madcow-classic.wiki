@@ -103,4 +103,5 @@ Click one of the following links for more information about a given Madcow table
 * [[Table Select Field]]
 * [[Table Set Radio Button]]
 * [[Table Select Checkbox]]
+* [[Table Unselect Checkbox]]
 * [[Table Value]]
