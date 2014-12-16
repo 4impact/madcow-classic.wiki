@@ -102,4 +102,5 @@ Click one of the following links for more information about a given Madcow table
 * [[Table Count Header Columns]]
 * [[Table Select Field]]
 * [[Table Set Radio Button]]
+* [[Table Select Checkbox]]
 * [[Table Value]]
