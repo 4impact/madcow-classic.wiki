@@ -20,6 +20,7 @@
 * [[Previous Response]]
 * [[Select Checkbox]]
 * [[Select Field]]
+* [[Select Field By Index]]
 * [[Select Form]]
 * [[Set Radio Button]]
 * [[Show on Report]]
