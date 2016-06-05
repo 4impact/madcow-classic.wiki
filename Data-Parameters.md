@@ -11,15 +11,15 @@ Madcow provides an intuitive method for providing data parameters to Madcow test
 ### Define a Data Parameter
 
 To define a data parameter in a Madcow test we use the `@` symbol followed by the name you give the data parameter.
-
+The following example sets the variable 'myFirstName' to 'Harry'
 ```
-@myFirstName=Madcow
+@myFirstName=Harry
 ```
 
 ### Use a Defined Data Parameter
 
 To use a data parameter in a Madcow test we again use the `@` symbol followed by the name of the data parameter you require.
-
+The following example would place the content of 'myFirstName' into the mapped firstNameField.
 ```
 firstNameField.value = @myFirstName
 ```
@@ -31,7 +31,7 @@ Madcow provides the ability to store the value of a web page element during test
 ### Define a Runtime Data Parameter
 
 To define a runtime data parameter in a Madcow test we use the Madcow `store` operation on an web page element passing it the name of the data parameter to store.
-
+In the following example read it as 'MyReferenceNumber is now a reference to the value of generatedReferenceNumber'.
 ```
 generatedReferenceNumber.store = MyReferenceNumber
 ```
@@ -39,7 +39,7 @@ generatedReferenceNumber.store = MyReferenceNumber
 ### Use a Runtime Data Parameter
 
 To use a runtime data parameter in a Madcow test we again use the `@` symbol followed by the name of the stored data parameter.
-
+This will set the mapped searchField to have the value referenced by MyReferenceNumber
 ```
 searchField.value = @MyReferenceNumber
 ```
